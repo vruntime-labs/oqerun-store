@@ -35,7 +35,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://paipiange2.github.io/ai-minigame-publisher/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -146,7 +146,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://ancientbeast.com/favicon.png",
       "screenshots": [],
       "homepage": "https://AncientBeast.com",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -203,7 +203,7 @@ export const remoteCatalog: Application[] = [
         "https://angular.dev/assets/images/ng-image.jpg"
       ],
       "homepage": "https://angular.dev",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -253,7 +253,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://www.assemblyscript.org/favicons/android-chrome-512x512.png",
       "screenshots": [],
       "homepage": "https://www.assemblyscript.org",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -300,7 +300,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://builder.io",
-      "lastUpdated": "2026-12-24",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -406,7 +406,7 @@ export const remoteCatalog: Application[] = [
         "https://capacitorjs.com/og.png"
       ],
       "homepage": "https://capacitorjs.com",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -463,7 +463,7 @@ export const remoteCatalog: Application[] = [
         "https://kotlinlang.org/assets/images/open-graph/compose-multiplatform.png"
       ],
       "homepage": "https://jetbrains.com/lp/compose-multiplatform",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -520,7 +520,7 @@ export const remoteCatalog: Application[] = [
         "https://daily.dev/og-image.png?v=a830cdf1"
       ],
       "homepage": "https://daily.dev",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -577,7 +577,7 @@ export const remoteCatalog: Application[] = [
         "https://dashy.to/img/dashy.png"
       ],
       "homepage": "https://dashy.to",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -634,7 +634,7 @@ export const remoteCatalog: Application[] = [
         "https://devdocs.io/images/icon-320.png"
       ],
       "homepage": "https://devdocs.io",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": true,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -736,7 +736,7 @@ export const remoteCatalog: Application[] = [
         "https://folia-site.cielaniska.top/hero.png"
       ],
       "homepage": "https://folia-site.cielaniska.top/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -842,7 +842,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://github.githubassets.com/images/icons/emoji/unicode/1f300.png",
       "screenshots": [],
       "homepage": "https://svenstaro.github.io/genact/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -892,7 +892,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://registry.npmmirror.com/@gkd-kit/docs/0.0.1794925436093/files/.vitepress/dist/icon.svg",
       "screenshots": [],
       "homepage": "https://gkd.li",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -996,7 +996,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://op7418.github.io/guizang-game-skill/assets/ui/favicon.png",
       "screenshots": [],
       "homepage": "https://op7418.github.io/guizang-game-skill/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1053,7 +1053,7 @@ export const remoteCatalog: Application[] = [
         "https://writewithharper.com/wp-content/themes/harper/assets/images/social_image.png"
       ],
       "homepage": "https://writewithharper.com",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1107,7 +1107,7 @@ export const remoteCatalog: Application[] = [
         "https://hoppscotch.io/banner.png"
       ],
       "homepage": "https://hoppscotch.io",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1164,7 +1164,7 @@ export const remoteCatalog: Application[] = [
         "https://frappe.io/files/Frappe%20HR.png"
       ],
       "homepage": "https://frappe.io/hr",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1218,7 +1218,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "http://dougmcinnes.com/2010/05/12/html-5-asteroids/",
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1269,7 +1269,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://inkline.typeonce.games/favicon.svg",
       "screenshots": [],
       "homepage": "https://inkline.typeonce.games",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1326,7 +1326,7 @@ export const remoteCatalog: Application[] = [
         "https://ionicframework.com/img/framework-og-img.png"
       ],
       "homepage": "https://ionicframework.com",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1383,7 +1383,7 @@ export const remoteCatalog: Application[] = [
         "https://4gray.github.io/iptvnator/og-image.png"
       ],
       "homepage": "https://4gray.github.io/iptvnator/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1661,7 +1661,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://leptos.dev",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1762,7 +1762,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://developer.chrome.com/docs/lighthouse/overview/icons/icon-512x512.png",
       "screenshots": [],
       "homepage": "https://developer.chrome.com/docs/lighthouse/overview/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1815,7 +1815,7 @@ export const remoteCatalog: Application[] = [
         "https://meshery.io/assets/images/logos/meshery-gradient.png"
       ],
       "homepage": "https://meshery.io",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1869,7 +1869,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://mykonos-island-voxels.netlify.app",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -1921,7 +1921,7 @@ export const remoteCatalog: Application[] = [
         "https://opengym.ch/img/social-v2.jpg"
       ],
       "homepage": "https://opengym.ch",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2031,7 +2031,7 @@ export const remoteCatalog: Application[] = [
         "https://pairdrop.net/images/pairdrop_screenshot_mobile_6.png"
       ],
       "homepage": "https://pairdrop.net",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2082,7 +2082,7 @@ export const remoteCatalog: Application[] = [
         "https://perspective-dev.github.io/projects/light/collage.png"
       ],
       "homepage": "https://perspective-dev.github.io/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2184,7 +2184,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://pyodide.org/en/stable/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2231,7 +2231,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://quasar.dev",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2288,7 +2288,7 @@ export const remoteCatalog: Application[] = [
         "https://www.raylib.com/common/img/raylib_logo_card.png"
       ],
       "homepage": "http://www.raylib.com",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2345,7 +2345,7 @@ export const remoteCatalog: Application[] = [
         "https://erkamyaman.github.io/rea-games/assets/social-preview.png"
       ],
       "homepage": "https://erkamyaman.github.io/rea-games",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2398,11 +2398,9 @@ export const remoteCatalog: Application[] = [
     "fileAssociations": [],
     "metadata": {
       "iconUrl": "https://img.itch.zone/aW1hZ2UvMTU4NTg4Lzc4NTU5Ny5wbmc=/32x32%23/0yhJrw.png",
-      "screenshots": [
-        "https://img.itch.zone/aW1hZ2UvMTU4NTg4Lzc4NTU5Ny5wbmc=/original/tAjW0L.png"
-      ],
+      "screenshots": [],
       "homepage": "https://bayat.itch.io/red-runner",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2516,7 +2514,7 @@ export const remoteCatalog: Application[] = [
         "https://cognitum.one/cognitum-share-logo-v2.png"
       ],
       "homepage": "https://cognitum.one",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2573,7 +2571,7 @@ export const remoteCatalog: Application[] = [
         "https://snapdrop.net/images/og-card-2.jpg"
       ],
       "homepage": "https://snapdrop.net",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2670,7 +2668,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "http://tesseract.projectnaptha.com/",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-28",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2718,7 +2716,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://demo.liketrek.com/icons/icon-512x512.png",
       "screenshots": [],
       "homepage": "https://demo.liketrek.com",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": true,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2735,6 +2733,63 @@ export const remoteCatalog: Application[] = [
         "pwa",
         "real-time",
         "self-hosted"
+      ],
+      "discoverySource": "github-topic-discovery"
+    }
+  },
+  {
+    "id": "community.github.babysor.universalthroat",
+    "name": "UniversalThroat",
+    "version": "0.0.0",
+    "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+    "category": "Media",
+    "icon": "♫",
+    "featured": false,
+    "publisher": {
+      "name": "babysor",
+      "verified": false
+    },
+    "listing": "community",
+    "source": {
+      "type": "github",
+      "repository": "babysor/UniversalThroat"
+    },
+    "license": "MIT",
+    "type": "wasm",
+    "compatibility": {
+      "minimumOqerunVersion": "0.1.0"
+    },
+    "installation": {
+      "method": "wasm",
+      "url": "https://noizai.github.io/universal-throat/"
+    },
+    "permissions": [
+      "network"
+    ],
+    "fileAssociations": [],
+    "metadata": {
+      "iconUrl": "https://noizai.github.io/universal-throat/favicon.svg?v=2",
+      "screenshots": [
+        "https://noizai.github.io/universal-throat/atlas-social.jpg"
+      ],
+      "homepage": "https://noizai.github.io/universal-throat/",
+      "lastUpdated": "2026-12-29",
+      "offline": true,
+      "versionStrategy": "rolling",
+      "reviewStatus": "unverified",
+      "tags": [
+        "audio",
+        "beatbox",
+        "bioacoustics",
+        "browser",
+        "dsp",
+        "fdtd",
+        "offline",
+        "openai-compatible",
+        "physical-ai",
+        "physics-simulation",
+        "rust",
+        "singing"
       ],
       "discoverySource": "github-topic-discovery"
     }
@@ -2830,7 +2885,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://wasmer.io/favicon.ico",
       "screenshots": [],
       "homepage": "https://wasmer.io",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2882,7 +2937,7 @@ export const remoteCatalog: Application[] = [
     "metadata": {
       "screenshots": [],
       "homepage": "https://wasmtime.dev/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2937,7 +2992,7 @@ export const remoteCatalog: Application[] = [
       "iconUrl": "https://pion.ly/favicon.svg",
       "screenshots": [],
       "homepage": "https://pion.ly",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -2994,7 +3049,7 @@ export const remoteCatalog: Application[] = [
         "https://webvm.io/assets/social_2024.png"
       ],
       "homepage": "https://webvm.io",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-29",
       "offline": false,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
@@ -3050,7 +3105,7 @@ export const remoteCatalog: Application[] = [
         "https://0xlei.tech/words/brand/og-card.jpg"
       ],
       "homepage": "https://0xlei.tech/words/",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "offline": true,
       "versionStrategy": "rolling",
       "reviewStatus": "unverified",
